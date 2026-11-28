@@ -11,8 +11,8 @@ build step to run.
 |---|---|
 | `_config.yml` | Site title, description, and the `baseurl` setting |
 | `_data/navigation.yml` | The navigation tabs |
-| `_data/papers.yml` | The paper cards on the Research page |
-| `_data/movies.yml` | The simulation movies on the Research page |
+| `_data/papers.yml` | The paper cards on the Publications page |
+| `_data/movies.yml` | The simulation movies on the Simulations page |
 | `_data/links.yml` | The Favorite Links page content |
 | `_layouts/default.html` | The shared page frame (header, nav, footer) |
 | `assets/css/main.css` | All styling; colors are defined at the top |
@@ -29,7 +29,7 @@ remove its tab, or copy one to add a tab. Entries with `external: true` point
 at a full URL and open in a new browser tab. The order in the file is the
 order on the page.
 
-### Add a paper to the Research page
+### Add a paper to the Publications page
 
 1. Pick a figure from the paper and save it (roughly 1200 px wide) into
    `assets/images/papers/`, named like `firstauthor2027.jpg`.

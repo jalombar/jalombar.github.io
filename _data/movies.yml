@@ -1,4 +1,4 @@
-# Simulation movies on the Research page. Files live in assets/movies/
+# Simulation movies on the Simulations page. Files live in assets/movies/
 # with a matching poster frame in assets/images/posters/.
 - title: A head-on impact at 3,500 km/s
   file: /assets/movies/stripped-stars-case6.mp4
