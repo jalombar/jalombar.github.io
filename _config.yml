@@ -22,3 +22,10 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+
+# Default picture for link previews (Slack, email, social media) on every page.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/portrait.jpg
