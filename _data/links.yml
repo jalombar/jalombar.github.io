@@ -18,8 +18,8 @@
 
 - category: Research tools
   links:
-    - title: NASA Astrophysics Data System
-      url: "https://ui.adsabs.harvard.edu/"
+    - title: SciX (NASA Science Explorer)
+      url: "https://scixplorer.org/"
       note: The search engine astronomers use to find research papers.
     - title: collAIder
       url: "https://elenagonzalez870.github.io/collAIder/"
