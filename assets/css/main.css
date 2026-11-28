@@ -268,7 +268,7 @@ main > .wrap.research-body { padding-top: 1rem; }
   font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--accent);
+  color: var(--accent-dark);
 }
 
 .video-feature-list { list-style: none; margin: 0; padding: 0; }
@@ -442,11 +442,11 @@ main > .wrap.research-body { padding-top: 1rem; }
 .btn:hover { background: var(--accent); border-color: var(--accent); color: #ffffff; }
 
 .btn-solid {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
   color: #ffffff;
 }
-.btn-solid:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #ffffff; }
+.btn-solid:hover { background: var(--ink); border-color: var(--ink); color: #ffffff; }
 
 /* Wikipedia-style infobox on the About page */
 
